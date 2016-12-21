@@ -5,7 +5,7 @@ To setup a local Echolyze development environment, follow these steps:
 
 1. Download and install [MAMP](https://www.mamp.info/en/). The free version of MAMP will be sufficient. 
 
-2. Clone this Echolyze repository into the root of your MAMP site. 
+2. Clone the contents of the Echolyze repository into the root of your MAMP site. 
 
 3. Start MAMP and access your site's url (likely <http://localhost/>).
 
