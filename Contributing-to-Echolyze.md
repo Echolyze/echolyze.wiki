@@ -1,6 +1,6 @@
 Echolyze's backend is written in PHP with a primarily JavaScript/HTML/CSS based front end (though some front end operations are also PHP). A MySQL database is also used to store project data. 
 
-# Setting up a Development Environment
+# Setting up a Local Environment
 To setup a local Echolyze development environment, follow these steps:
 
 1. Download and install [MAMP](https://www.mamp.info/en/). The free version of MAMP will be sufficient. 
