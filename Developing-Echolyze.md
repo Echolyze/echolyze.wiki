@@ -1,5 +1,3 @@
-\ Echolyze is a web application designed to make annotating and reporting on text based data sources easier. 
-
 Echolyze's backend is written in PHP with a primarily JavaScript/HTML/CSS based front end (though some front end operations are also PHP).
 
 # Getting Started
@@ -9,4 +7,4 @@ To setup a local Echolyze development environment, follow these steps:
 
 2. Clone this Echolyze repository into the root of your MAMP site. 
 
-3. Start MAMP and access your site's url (likely http://localhost/).
+3. Start MAMP and access your site's url (likely <http://localhost/>).
