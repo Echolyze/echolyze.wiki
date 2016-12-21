@@ -49,11 +49,18 @@ Artifacts should be thought of as large text documents. Within each text documen
 1. From the "Step 3: Artifact Coding" field of the Artifact Detail screen, use your mouse curser to highlight the text you wish to code. 
 2. Click the "Code Selected Text" button that appears.
 [![Screenshot 2016-12-21 14.54.19.png](https://s23.postimg.org/6t70dt1sr/Screenshot_2016_12_21_14_54_19.png)](https://postimg.org/image/b2bqfz51z/)
-3. In the "Word / Fragment Code Details" form (to the right of the text artifact), specify the details about this fragment. 
+3. In the "Word / Fragment Code Details" form (to the right of the text artifact), specify the details about this fragment.
+
     3.1. Codes: Select any codes that apply to this fragment.
-    3.2. Source: Specify the node that is projecting / communicating this information. 
+
+    3.2. Source: Specify the node that is projecting / communicating this information.
+
     3.3. Valence: Is the information being conveyed in this fragment positive or negative?
+
     3.4. Target: Choose the node that this information is directed towards and/or regarding. 
+
+    [![Screenshot 2016-12-21 15.19.22.png](https://s29.postimg.org/xnxw5exzr/Screenshot_2016_12_21_15_19_22.png)](https://postimg.org/image/spadqvu6r/)
+
 4. Click the "Save Fragment" button from the "Word / Fragment Code Details" form.
 5. Your coded fragment will appear yellow in the artifact. This indicates the fragment details have beens saved.
 6. Complete steps 2 - 5 for any text fragments you wish to code.
