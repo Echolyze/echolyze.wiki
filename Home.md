@@ -25,7 +25,7 @@ The standard workflow of Echolyze is as follows:
 5. From the "Artifacts & Coding" section of the Echolyze project, the user can isolate fragments of their text artifact, and track the codes and nodes that are relevant for each of the given fragments.
 6. After recording the target, source, and codes for multiple text fragments, a user can use the "Reporting" section of the Echolyze project to run a series of reports about the artifacts that have been added to the project. 
 
-The [Common Echolyze Tasks](https://github.com/Echolyze/echolyze/wiki/Common-Echolyze-Tasks) section of this wiki outlines the common tasks (by section/page). This can be helpful for answering questions such as "How do I create a project", "What is a text fragment?", etc..
+The [Common Echolyze Tasks](https://github.com/Echolyze/echolyze/wiki/Common-Echolyze-Tasks) section of this wiki outlines the common tasks (by section/page). This can be helpful for answering questions such as "How do I create a project?", "What is a text fragment?", etc..
 
 # Bugs & Feedback
 Please report all bugs & feedback items in the [Issues](https://github.com/Echolyze/echolyze/issues) section of this GitHub Project. Note: all issues created are publicly available. 
