@@ -42,15 +42,36 @@ Artifacts should be thought of as large text documents. Within each text documen
 1. From the "Artifacts & Coding" tab of the project, click the "Add New Artifact" button. 
 2. In the page that loads, specify a name for the artifact (such as "Phil's Interview"). Depending on how you're organizing your artifacts, you _may_ wish to associate a code(s) with the artifact. This code will be attached to the entire artifact (which is independent of any individual text fragments).
 3. In the "Step 1: Raw Artifact" field, paste (or type) the contents of your artifact. Make necessary adjustments to the formatting as you see fit, however please refrain from using multiple sizes of text and only apply styling through the tool bar.
-4. If you'd like to code the artifact now, use the "Next Step" button to access the "Step 3: Artifact Coding" field and follow the instructions in the "Coding Text Fragments within an Artifact" section below. If you'd like to return to this later, click the blue "Save Artifact & Coded Segments" button (bottom left corner).
-5. Upon saving, a modal window will be launched illustrating the save status. Once complete, the modal will be closed.
+4. If you'd like to code the artifact now, use the "Next Step" button to access the "Step 3: Artifact Coding" field and follow the instructions in the "Coding Text Fragments within an Artifact" section below. If you'd like to return to this later, click the blue "Save Artifact & Coded Fragments" button (bottom left corner).
+5. Upon saving, a modal window will be launched illustrating the save status. Once complete, the modal will be closed and you will be redirected to the All Artifacts table.
 
 ## Coding Text Fragments within an Artifact
-
+1. From the "Step 3: Artifact Coding" field of the Artifact Detail screen, use your mouse curser to highlight the text you wish to code. 
+2. Click the "Code Selected Text" button that appears.
+[![Screenshot 2016-12-21 14.54.19.png](https://s23.postimg.org/6t70dt1sr/Screenshot_2016_12_21_14_54_19.png)](https://postimg.org/image/b2bqfz51z/)
+3. In the "Word / Fragment Code Details" form (to the right of the text artifact), specify the details about this fragment. 
+    3.1. Codes: Select any codes that apply to this fragment.
+    3.2. Source: Specify the node that is projecting / communicating this information. 
+    3.3. Valence: Is the information being conveyed in this fragment positive or negative?
+    3.4. Target: Choose the node that this information is directed towards and/or regarding. 
+4. Click the "Save Fragment" button from the "Word / Fragment Code Details" form.
+5. Your coded fragment will appear yellow in the artifact. This indicates the fragment details have beens saved.
+6. Complete steps 2 - 5 for any text fragments you wish to code.
+7. Click the "Save Artifact & Coded Fragments" button to save the artifact and the associated fragment codings.
+5. Upon saving, a modal window will be launched illustrating the save status. Once complete, the modal will be closed and you will be redirected to the All Artifacts table.
 
 # Reporting
 ## Single Node Matrix
+This report shows the relationship between a single source node and all the other nodes in the project. This report allows a user to access the number of positive and negative fragments, projected from the selected source node to each other node. 
+
 ## Fragments Summarized by Feelings
+Through this report a user can view all of the fragments that have been coded in the project. The fragments are grouped based on the source node, target node, and their valence. Thus, a user a can determine the total number of fragments related to two particular nodes while also viewing the precise contents of each fragment. This report also shows the source artifact. 
+
 ## Fragments Summarized by Code
-## Fragments Summarized by Feelings (Graph)
+Through this report a user can view all of the fragments that have been coded in the project. The fragments are grouped based on what codes have been applied to the fragment. Thus, a user a can determine the total number of fragments that have been applied a particular code while also viewing the precise contents of each fragment. This report also shows the source artifact. 
+
+## Fragments Summarized by Valence (Graph)
+This report provides a visual representation of all of the fragments in the project. Each node in the project is represented, with the lines between nodes illustrating the number of positive and/or negative fragments that have been recorded for those particular nodes. Using a mouse and keyboard, a user can pan/zoom through large graphs to view the results in finer detail. 
+
 ## Code Usage Summary
+The Code Usage Summary report considers all fragments but does not consider the source/target nodes related to each. This report simply outlines the number of fragments that have been coded with each code. In addition, this report displays the number of unique artifacts that contain the fragments for a particular code. For example, if the sole artifact in a project contains 6 fragments all coded with "students", the "# of Fragments" column would show 6 while the "# of Unique Artifacts" would show 1.
