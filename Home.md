@@ -8,7 +8,7 @@ It's **strongly recommended** you experiment and evaluate with the free hosted v
 
 1. Create your own Echolyze account from <https://echolyze.herokuapp.com> by clicking the "Register" link.
 2. After creating your account, you'll be redirected to the login page. Please login with your new account. 
-3. Using our "Your First Project" tutorial as a guide, create your first project, populate it with text artifacts, and begin reporting.
+3. Using our [Your First Project](https://github.com/Echolyze/echolyze/wiki/Your-First-Echolyze-Project) tutorial as a guide, create your first project, populate it with text artifacts, and begin reporting.
 
 As you're getting familiar with Echolyze, take advantage of the "Help" button in the top right of each Echolyze screen. Clicking it will provide you easy access to some of the common tasks for that page.
 
