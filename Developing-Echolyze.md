@@ -1,4 +1,5 @@
-\Echolyze is a web application designed to make annotating and reporting on text based data sources easier. 
+\ Echolyze is a web application designed to make annotating and reporting on text based data sources easier. 
+
 Echolyze's backend is written in PHP with a primarily JavaScript/HTML/CSS based front end (though some front end operations are also PHP).
 
 # Getting Started
